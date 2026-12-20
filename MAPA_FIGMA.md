@@ -1,6 +1,6 @@
 # Mapa del diseño: de Figma a React
 
-Equipo: [número] · Emprendimiento: Beanywood Café · Figma: https://www.figma.com/design/TlAbUNVfs2EgUrj8mWm6K1/Beanywood-Cafe---Home-G2.fig?node-id=0-1Figma: [enlace con permiso de lectura]t=ceJuuhUzQbBiuJHU-1
+Equipo: [número] · Emprendimiento: Beanywood Café · Figma: https://www.figma.com/design/TlAbUNVfs2EgUrj8mWm6K1/Beanywood-Cafe---Home-G2.fig?node-id=0-1&t=ceJuuhUzQbBiuJHU-1
 
 Va en la raíz del repositorio. Se llena **antes de programar** y se actualiza al terminar.
 

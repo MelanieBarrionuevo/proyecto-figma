@@ -34,7 +34,7 @@ const ProductCard = ({ product, onAddToCart }) => {
           fullWidth
           className={styles.cta}
           onClick={() => onAddToCart(product)}
-          aria-label={soldOut ? `Avísame cuando haya ${name}` : `Añadir ${name} al carrito`}
+          ariaLabel={soldOut ? `Avísame cuando haya ${name}` : `Añadir ${name} al carrito`}
           disabled={soldOut}
         >
           {soldOut ? "Avísame" : "Añadir al carrito"}

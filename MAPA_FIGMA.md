@@ -16,12 +16,12 @@ Una fila por componente de React. Lo que se repite en Figma (◇ componente con 
 
 | Componente de Figma (capa) | Componente de React | Props (nombre: tipo) | ¿`children`? | ¿Se repite? | Dueño (integrante) |
 |---|---|---|---|---|---|
-| `Header` | `Header` | `navItems: string[]`, `cartCount: number` | No | No | Integrante 3 |
-| `Section` | `Section` | `title: string`, `eyebrow: string` | Sí | Sí (2 usos) | Integrante 4 |
-| `ProductCard` | `ProductCard` | `product: object`, `onAddToCart: function` | No | Sí | Integrante 1 |
-| `StockFilter` | `StockFilter` | `checked: boolean`, `onChange: function` | No | No | Integrante 2 |
-| `ProductGrid` | `ProductGrid` | `products: object[]`, `onAddToCart: function` | No | Sí | Integrante 2 |
-| `Footer` | `Footer` | `columns: object[]`, `payments: string[]` | No | No | Integrante 4 |
+| `Header` | `Header` | `navItems: string[]`, `cartCount: number` | No | No | Mirley Ñacato |
+| `Section` | `Section` | `title: string`, `eyebrow: string` | Sí | Sí (2 usos) | Daniel Guevara |
+| `ProductCard` | `ProductCard` | `product: object`, `onAddToCart: function` | No | Sí | Melanie Barrionuevo |
+| `StockFilter` | `StockFilter` | `checked: boolean`, `onChange: function` | No | No | Michael Tonato |
+| `ProductGrid` | `ProductGrid` | `products: object[]`, `onAddToCart: function` | No | Sí | Michael Tonato |
+| `Footer` | `Footer` | `columns: object[]`, `payments: string[]` | No | No | Daniel Guevara |
 
 ## 3. Datos y acción principal
 

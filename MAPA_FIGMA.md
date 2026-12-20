@@ -63,3 +63,9 @@ Cada integrante revisa **sus** componentes. «Antes» es lo que tenían (cópien
 | 7 | Estado y efectos: en su dueño | `ProductCard` | `const [added, setAdded] = useState(false)` en el hijo, que no es dueño del dato. | Se quitó el state; el hijo avisa con `onAddToCart` y el dueño es `App` (`0d7856d`). |
 | 5 | Semántica: `button` | `Button` | `Button` ignoraba `disabled`, y el producto agotado se podía pulsar. | `Button` pasa `disabled` al `<button>` (`8840f11`). |
 | 6 | ARIA e imágenes: contraste | `ProductCard` | `.old { color: var(--neutral-muted); }` daba 4,28:1 sobre el fondo crema. | `color: var(--brand-brown)` da 8,87:1 (`7726906`). |
+| 6 | ARIA e imágenes: `id` con `useId` | `StockFilter` | El `<label>` envolvía al `<input>` sin `id` ni `htmlFor`. | El `input` usa un `id` de `useId` y el `<label>` lo une con `htmlFor` (`6a831ff`). |
+| 6 | ARIA e imágenes: `aria-live` | `ProductGrid` | El mensaje «No hay productos disponibles» solo se dibujaba con la lista vacía y no tenía `aria-live`. | El `<p>` siempre existe, con `aria-live="polite"`, y solo cambia su texto (`a2cf4cd`). |
+| 7 | Estado y efectos: lo que se calcula no se guarda | `ProductGrid` | `visibleProducts` se calcula en el render con `filter`; el único state es `onlyAvailable`. | Sin cambios; revisado. |
+| 5 | Semántica: `button` | `Header` | Los iconos de buscar, cuenta y carrito eran `<span aria-label>`, sin rol ni foco con Tab. | Son `<button type="button">` con su `aria-label` (`9439ef8`). |
+| 6 | ARIA e imágenes: `aria-live` | `Header` | El contador del carrito cambiaba sin avisar. | El contador tiene `aria-live="polite"` (`9439ef8`). |
+| 6 | ARIA e imágenes: foco visible | `Header` | El botón no tenía foco visible ni se había quitado el estilo por defecto. | `.iconButton` con `border: 0`, `background: transparent` y `&:focus-visible` (`0ee267a`). |

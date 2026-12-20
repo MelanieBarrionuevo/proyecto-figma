@@ -2,19 +2,11 @@ import Badge from "./Badge";
 import Button from "./Button";
 import formatPrice from "../utils/formatPrice";
 import styles from "./ProductCard.module.css";
-import { useState } from "react";
 
 // Figma: ProductCard — State = Default | Hover (:hover) | SoldOut (prop soldOut)
 const ProductCard = ({ product, onAddToCart }) => {
   const soldOut = product.soldOut;
   const { name, price, oldPrice, badge, image, imageBg} = product;
-  const [added, setAdded] = useState(false);
-
-  const handleAddToCart = () => {
-    onAddToCart(product);
-    setAdded(true);
-  };
-
   return (
     <article className={`${styles.card} ${soldOut ? styles.soldOut : ""}`}>
       <div className={`${styles.image} ${imageBg ? styles[imageBg] : ""}`}>
@@ -41,11 +33,11 @@ const ProductCard = ({ product, onAddToCart }) => {
           showIcon={false}
           fullWidth
           className={styles.cta}
-          type="button"
-          onClick={handleAddToCart}
+          onClick={() => onAddToCart(product)}
+          aria-label={soldOut ? `Avísame cuando haya ${name}` : `Añadir ${name} al carrito`}
           disabled={soldOut}
         >
-          {soldOut ? "Avísame" : added ? "Añadido" : "Añadir al carrito"}
+          {soldOut ? "Avísame" : "Añadir al carrito"}
         </Button>
       </div>
     </article>

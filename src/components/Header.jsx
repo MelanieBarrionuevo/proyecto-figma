@@ -21,16 +21,16 @@ const Header = ({ navItems, cartCount = 0 }) => {
         </nav>
 
         <div className={styles.actions}>
-          <span className={styles.iconButton} aria-label="Buscar">
+          <button type="button" className={styles.iconButton} aria-label="Buscar">
             <Icon name="search" size={22} />
-          </span>
-          <span className={styles.iconButton} aria-label="Mi cuenta">
+          </button>
+          <button type="button" className={styles.iconButton} aria-label="Mi cuenta">
             <Icon name="user" size={22} />
-          </span>
-          <span className={styles.iconButton} aria-label="Carrito">
+          </button>
+          <button type="button" className={styles.iconButton} aria-label="Carrito">
             <Icon name="bag" size={22} />
-            <span className={styles.count}>{cartCount}</span>
-          </span>
+            <span className={styles.count} aria-live="polite">{cartCount}</span>
+          </button>
         </div>
       </div>
     </header>

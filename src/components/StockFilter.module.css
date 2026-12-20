@@ -4,6 +4,9 @@
   gap: var(--space-8);
   color: var(--brand-ink);
   font: var(--text-label-m);
+}
+
+.filter label {
   cursor: pointer;
 }
 

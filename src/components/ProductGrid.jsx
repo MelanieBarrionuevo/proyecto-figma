@@ -1,6 +1,6 @@
 import { useState } from "react";
 import ProductCard from "./ProductCard";
-import SectionHeader from "./SectionHeader";
+import Section from "./Section";
 import StockFilter from "./StockFilter";
 import styles from "./ProductGrid.module.css";
 
@@ -10,10 +10,9 @@ const ProductGrid = ({ eyebrow, title, linkLabel, products, onAddToCart }) => {
   const visibleProducts = onlyAvailable ? products.filter((product) => !product.soldOut) : products;
 
   return (
-    <section className={`section ${styles.section}`}>
-      <div className={`container ${styles.inner}`}>
-        <SectionHeader eyebrow={eyebrow} title={title} linkLabel={linkLabel} />
-        <StockFilter checked={onlyAvailable} onChange={setOnlyAvailable} />
+    <Section eyebrow={eyebrow} title={title} linkLabel={linkLabel} className={styles.section}>
+      <StockFilter checked={onlyAvailable} onChange={setOnlyAvailable} />
+      <div>
         <ul className={styles.grid}>
           {visibleProducts.map((product) => (
             <li key={product.id}>
@@ -21,11 +20,11 @@ const ProductGrid = ({ eyebrow, title, linkLabel, products, onAddToCart }) => {
             </li>
           ))}
         </ul>
-        {visibleProducts.length === 0 && (
-          <p className={styles.empty}>No hay productos disponibles.</p>
-        )}
+        <p className={styles.empty} aria-live="polite">
+          {visibleProducts.length === 0 && "No hay productos disponibles."}
+        </p>
       </div>
-    </section>
+    </Section>
   );
 };
 

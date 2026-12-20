@@ -3,12 +3,12 @@ import CarouselArrow from "./CarouselArrow";
 import styles from "./SectionHeader.module.css";
 
 // Figma: SectionHeader — Eyebrow, Title, Link label, Show link, Show arrows
-const SectionHeader = ({ eyebrow, title, linkLabel, showArrows = false }) => {
+const SectionHeader = ({ eyebrow, title, linkLabel, showArrows = false, titleId }) => {
   return (
     <div className={styles.header}>
       <div className={styles.titles}>
         <p className="eyebrow">{eyebrow}</p>
-        <h2 className={styles.title}>{title}</h2>
+        <h2 id={titleId} className={styles.title}>{title}</h2>
       </div>
 
       {(linkLabel || showArrows) && (

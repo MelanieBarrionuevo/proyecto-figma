@@ -7,7 +7,7 @@ const Gifts = ({ gifts }) => {
     <section className={styles.gifts}>
       <div className={`container ${styles.inner}`}>
         <div className={styles.copy}>
-          <p className="eyebrow">Regalos con tu pedido</p>
+          <p className={`eyebrow ${styles.eyebrow}`}>Regalos con tu pedido</p>
           <h2 className={styles.title}>Te los llevas gratis</h2>
           <p className={styles.body}>
             Se añaden solos al carrito cuando llegas al importe. Unidades muy limitadas, ¡hasta agotar

@@ -54,8 +54,8 @@ Cada integrante revisa **sus** componentes. «Antes» es lo que tenían (cópien
 | 1 | Nombres: PascalCase del negocio, no el nombre de la capa (`Frame23`) | | | |
 | 2 | Props: el nombre del dato o un objeto | | | |
 | 3 | Pureza: los datos llegan por props | | | |
-| 4 | Contenedores y listas: `children`; listas con `map` y `key` estable | | | |
+| 4 | Contenedores y listas: `children`; listas con `map` y `key` estable | `BestSellers`, `ProductGrid`, `Categories` | Cada componente repetía `<section><div className="container">` y `<SectionHeader>` a mano. | Usan `Section` con `children`; mantienen `map` y claves estables. |
 | 5 | Semántica: `header`, `main`, `section`, `article`, `button` | | | |
-| 6 | ARIA e imágenes: `alt`, nombre accesible, `id` con `useId`, botones repetidos con nombre propio, `aria-pressed` | | | |
+| 6 | ARIA e imágenes: `alt`, nombre accesible, `id` con `useId`, botones repetidos con nombre propio, `aria-pressed` | `Section` | `<section>` no tenía nombre accesible y `<h2>` no estaba asociado mediante `id`. | `Section` usa `useId`, pasa `titleId` a `SectionHeader` y aplica `aria-labelledby` al `<section>`. |
 | 7 | Estado y efectos: en su dueño, reemplazado y no mutado; lo que se calcula no se guarda; efectos con dependencias y limpieza | | | |
-| 8 | Archivos: un componente por archivo, rutas con `./`, datos en `src/data/`, un `.module.css` por componente | | | |
+| 8 | Archivos: un componente por archivo, rutas con `./`, datos en `src/data/`, un `.module.css` por componente | `Section` | La estructura reutilizable estaba repartida en varios componentes. | `Section.jsx` y `Section.module.css` centralizan el contenedor; `SectionHeader` mantiene el título asociado. |

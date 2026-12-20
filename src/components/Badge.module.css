@@ -1,0 +1,28 @@
+.badge {
+  display: inline-flex;
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-pill);
+  font: var(--text-label-s);
+  letter-spacing: var(--ls-label-s);
+  text-transform: uppercase;
+}
+
+.sale {
+  background: var(--brand-red);
+  color: var(--brand-cream);
+}
+
+.soldOut {
+  background: var(--brand-ink);
+  color: var(--brand-cream);
+}
+
+.new {
+  background: var(--brand-butter);
+  color: var(--brand-ink);
+}
+
+.gift {
+  background: var(--feedback-success);
+  color: var(--neutral-white);
+}

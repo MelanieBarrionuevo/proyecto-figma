@@ -1,0 +1,22 @@
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--promo-h);
+  padding-inline: var(--space-16);
+  background: var(--brand-ink);
+  color: var(--brand-cream);
+  overflow: hidden;
+}
+
+.message {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font: var(--text-label-m);
+  white-space: nowrap;
+}
+
+.icon {
+  color: var(--brand-butter);
+}

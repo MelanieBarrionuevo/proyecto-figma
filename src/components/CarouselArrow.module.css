@@ -1,0 +1,18 @@
+.arrow {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1.5px solid var(--brand-ink);
+  border-radius: var(--radius-pill);
+  background: var(--neutral-white);
+  color: var(--brand-ink);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    background: var(--brand-ink);
+    color: var(--brand-cream);
+  }
+}

@@ -1,0 +1,101 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding-bottom: var(--space-16);
+  border-radius: var(--radius-md);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    box-shadow var(--duration-fast) var(--ease-out);
+
+  &:hover,
+  &:focus-within {
+    background: var(--neutral-white);
+    box-shadow: var(--shadow-card-hover);
+  }
+}
+
+.image {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: var(--radius-md);
+  background: var(--brand-cream-dark);
+  overflow: hidden;
+
+  img {
+    width: 66%;
+    transition: transform var(--duration-fast) var(--ease-out);
+  }
+}
+
+.card:hover .image img {
+  transform: scale(1.16);
+}
+
+.butter {
+  background: var(--brand-butter);
+}
+
+.badge {
+  position: absolute;
+  top: var(--space-16);
+  left: var(--space-16);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding-inline: var(--space-16);
+}
+
+.name {
+  font: var(--text-heading-h4);
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-8);
+}
+
+.price {
+  font: var(--text-price);
+  color: var(--brand-red);
+}
+
+.old {
+  font: var(--text-body-s);
+  color: var(--neutral-muted);
+}
+
+.cta {
+  opacity: 0;
+  transition: opacity var(--duration-fast) var(--ease-out);
+}
+
+.card:hover .cta,
+.card:focus-within .cta {
+  opacity: 1;
+}
+
+.soldOut {
+  .image img {
+    opacity: 0.45;
+  }
+  .price {
+    color: var(--neutral-muted);
+  }
+  .cta {
+    opacity: 1;
+  }
+}
+
+/* En pantallas táctiles no hay hover: el botón siempre se ve */
+@media (hover: none) {
+  .cta {
+    opacity: 1;
+  }
+}

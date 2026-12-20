@@ -1,0 +1,20 @@
+.filter {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  color: var(--brand-ink);
+  font: var(--text-label-m);
+  cursor: pointer;
+}
+
+.filter input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--brand-red);
+  cursor: pointer;
+}
+
+.filter input:focus-visible {
+  outline: 2px solid var(--brand-red);
+  outline-offset: 2px;
+}

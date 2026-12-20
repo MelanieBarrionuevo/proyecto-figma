@@ -1,0 +1,10 @@
+.link {
+  font: var(--text-body-s);
+  color: var(--brand-cream);
+  transition: color var(--duration-fast) var(--ease-out);
+
+  &:hover {
+    color: var(--brand-butter);
+    text-decoration: underline;
+  }
+}

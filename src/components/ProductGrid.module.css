@@ -1,0 +1,20 @@
+.section {
+  background: var(--neutral-white);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-48);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-48);
+}
+
+.empty {
+  color: var(--neutral-muted);
+  font: var(--text-body-m);
+}

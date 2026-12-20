@@ -1,0 +1,12 @@
+/* Barra promo + header fijos (en Figma: "PromoBar (fixed)" y "Header (fixed)") */
+.top {
+  position: fixed;
+  top: 0;
+  inset-inline: 0;
+  z-index: 10;
+}
+
+/* Hueco que ocupa la barra fija (en Figma: "TopSpacer") */
+main {
+  padding-top: var(--top-h);
+}

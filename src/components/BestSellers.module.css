@@ -1,0 +1,23 @@
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-48);
+}
+
+.track {
+  display: flex;
+  gap: var(--space-24);
+  padding-block: var(--space-8) var(--space-32); /* deja ver la sombra del hover */
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.slide {
+  flex: 0 0 300px;
+  scroll-snap-align: start;
+}

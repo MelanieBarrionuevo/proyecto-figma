@@ -1,0 +1,122 @@
+.hero {
+  background: var(--brand-red);
+  color: var(--brand-cream);
+  overflow: hidden;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-48);
+  padding-block: var(--space-64);
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-24);
+  max-width: 660px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--space-8) var(--space-16);
+  border-radius: var(--radius-pill);
+  background: var(--brand-butter);
+  color: var(--brand-ink);
+  font: var(--text-label-s);
+  letter-spacing: var(--ls-label-s);
+  text-transform: uppercase;
+}
+
+.title {
+  font: var(--text-display-xl);
+  letter-spacing: var(--ls-display-xl);
+}
+
+.subtitle {
+  font: var(--text-body-l);
+  opacity: 0.9;
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-16);
+}
+
+/* Composición de ilustraciones (HeroArt) */
+.art {
+  position: relative;
+  flex: none;
+  width: 560px;
+  height: 520px;
+}
+
+.circle {
+  position: absolute;
+  top: 10px;
+  left: 30px;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: var(--brand-butter);
+}
+
+.art img {
+  position: absolute;
+}
+
+.capsules {
+  left: 20px;
+  top: 200px;
+  width: 260px;
+  transform: rotate(8deg);
+}
+
+.bag {
+  left: 150px;
+  top: 40px;
+  width: 340px;
+}
+
+.mug {
+  left: 350px;
+  top: 290px;
+  width: 200px;
+  transform: rotate(-6deg);
+}
+
+.sticker {
+  position: absolute;
+  top: 30px;
+  left: 400px;
+  display: grid;
+  place-content: center;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: var(--brand-ink);
+  text-align: center;
+  transform: rotate(12deg);
+
+  strong {
+    font: var(--text-heading-h3);
+    color: var(--brand-butter);
+  }
+  small {
+    font: var(--text-label-s);
+    letter-spacing: var(--ls-label-s);
+    text-transform: uppercase;
+  }
+}
+
+@media (max-width: 1100px) {
+  .art {
+    display: none;
+  }
+}

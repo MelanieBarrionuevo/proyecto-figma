@@ -1,0 +1,28 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.wordmark {
+  font: var(--text-logo);
+  color: var(--brand-red);
+}
+
+.tag {
+  padding: var(--space-4) var(--space-8);
+  border-radius: var(--radius-pill);
+  background: var(--brand-ink);
+  color: var(--brand-cream);
+  font: var(--text-label-s);
+  letter-spacing: var(--ls-label-s);
+  text-transform: uppercase;
+}
+
+.light .wordmark {
+  color: var(--brand-cream);
+}
+
+.light .tag {
+  background: var(--brand-red);
+}

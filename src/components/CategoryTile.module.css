@@ -1,0 +1,60 @@
+.tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 340px;
+  padding: var(--space-24);
+  border-radius: var(--radius-lg);
+  background: var(--brand-butter);
+  overflow: hidden;
+  transition: background-color var(--duration-fast) var(--ease-out);
+}
+
+.image {
+  align-self: center;
+  width: 190px;
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+.label {
+  font: var(--text-heading-h3);
+  letter-spacing: var(--ls-heading-h3);
+  color: var(--brand-ink);
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+.arrow {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-ink);
+  color: var(--brand-cream);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+}
+
+.tile:hover {
+  background: var(--brand-red);
+
+  .image {
+    transform: scale(1.16);
+  }
+  .label {
+    color: var(--brand-cream);
+  }
+  .arrow {
+    background: var(--brand-cream);
+    color: var(--brand-red);
+  }
+}

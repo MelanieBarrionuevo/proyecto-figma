@@ -1,0 +1,61 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  padding: var(--space-16) var(--space-24);
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  font: var(--text-label-m);
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out);
+}
+
+.full {
+  width: 100%;
+}
+
+.primary {
+  background: var(--brand-red);
+  color: var(--brand-cream);
+
+  &:hover {
+    background: var(--brand-red-dark);
+  }
+}
+
+.secondary {
+  background: transparent;
+  color: var(--brand-ink);
+  border-color: var(--brand-ink);
+
+  &:hover {
+    background: var(--brand-ink);
+    color: var(--brand-cream);
+  }
+}
+
+.light {
+  background: var(--brand-cream);
+  color: var(--brand-ink);
+
+  &:hover {
+    background: var(--brand-butter);
+  }
+}
+
+/* Botón con borde crema sobre fondo rojo (hero) */
+.ghost {
+  background: transparent;
+  color: var(--brand-cream);
+  border-color: var(--brand-cream);
+
+  &:hover {
+    background: var(--brand-cream);
+    color: var(--brand-red);
+  }
+}

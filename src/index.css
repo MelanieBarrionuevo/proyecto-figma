@@ -1,0 +1,201 @@
+/* =========================================================
+   Beanywood Café — Design tokens
+   Fuente: Figma "Beanywood Café — Home (v5)"
+   Colección "Beanywood / Tokens" + estilos de texto y efecto
+   ========================================================= */
+
+:root {
+  /* ---------- Colores · brand ---------- */
+  --brand-red: #c8281f;
+  --brand-red-dark: #9e1c15;
+  --brand-cream: #f6efe2;
+  --brand-cream-dark: #eadfcb;
+  --brand-ink: #1e1a17;
+  --brand-brown: #5a3a28;
+  --brand-butter: #f2c14e;
+  --brand-blue: #2d4a8a;
+
+  /* ---------- Colores · neutral / feedback ---------- */
+  --neutral-white: #ffffff;
+  --neutral-muted: #7a6f66;
+  --neutral-border: #d9cdb8;
+  --feedback-success: #2f7d4f;
+
+  /* ---------- Espaciado ---------- */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-80: 80px;
+
+  /* ---------- Radios ---------- */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* ---------- Tipografía · familias ---------- */
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-logo: 'Shrikhand', 'Bricolage Grotesque', serif;
+
+  /* ---------- Tipografía · estilos (shorthand font) ---------- */
+  /* uso: font: var(--text-heading-h2); letter-spacing: var(--ls-heading-h2); */
+  --text-display-xl: 800 88px/0.95 var(--font-display);
+  --text-display-l: 800 64px/1 var(--font-display);
+  --text-heading-h2: 800 44px/1.05 var(--font-display);
+  --text-heading-h3: 700 28px/1.15 var(--font-display);
+  --text-heading-h4: 700 20px/1.2 var(--font-display);
+  --text-logo: 400 34px/1.1 var(--font-logo);
+  --text-body-l: 400 18px/1.5 var(--font-body);
+  --text-body-m: 400 16px/1.5 var(--font-body);
+  --text-body-s: 400 14px/1.45 var(--font-body);
+  --text-label-m: 600 15px/1.2 var(--font-body);
+  --text-label-s: 700 12px/1.2 var(--font-body); /* + text-transform: uppercase */
+  --text-price: 700 18px/1.2 var(--font-body);
+
+  --ls-display-xl: -2px;
+  --ls-display-l: -1.5px;
+  --ls-heading-h2: -1px;
+  --ls-heading-h3: -0.5px;
+  --ls-label-s: 0.6px;
+
+  /* ---------- Sombras (Effect styles) ---------- */
+  --shadow-card-hover: 0 12px 28px 0 rgba(31, 26, 23, 0.18);
+  --shadow-drawer: -8px 0 40px 0 rgba(31, 26, 23, 0.25);
+
+  /* ---------- Movimiento (transiciones del prototipo) ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 0.2s;
+  --duration-base: 0.35s;
+
+  /* ---------- Layout ---------- */
+  --container: 1344px;
+  --gutter: var(--space-48);
+  --promo-h: 40px;
+  --header-h: 88px;
+  --top-h: calc(var(--promo-h) + var(--header-h));
+
+  /* ---------- Base ---------- */
+  font: var(--text-body-m);
+  color: var(--brand-ink);
+  background: var(--brand-cream);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    --gutter: var(--space-24);
+    --text-display-xl: 800 56px/0.95 var(--font-display);
+    --text-display-l: 800 44px/1 var(--font-display);
+    --text-heading-h2: 800 34px/1.05 var(--font-display);
+  }
+}
+
+/* ---------- Reset mínimo ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-red);
+  outline-offset: 2px;
+}
+
+/* Las anclas (#mas-vendido, #packs…) no quedan tapadas por el header fijo */
+[id] {
+  scroll-margin-top: var(--top-h);
+}
+
+/* ---------- Utilidades globales ---------- */
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--space-80);
+}
+
+.eyebrow {
+  font: var(--text-label-s);
+  letter-spacing: var(--ls-label-s);
+  text-transform: uppercase;
+  color: var(--brand-red);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

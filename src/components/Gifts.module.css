@@ -1,0 +1,35 @@
+.gifts {
+  background: var(--brand-butter);
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-48);
+  padding-block: var(--space-64);
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  max-width: 360px;
+}
+
+.title {
+  font: var(--text-heading-h2);
+  letter-spacing: var(--ls-heading-h2);
+}
+
+.body {
+  font: var(--text-body-m);
+  color: var(--brand-brown);
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-24);
+}

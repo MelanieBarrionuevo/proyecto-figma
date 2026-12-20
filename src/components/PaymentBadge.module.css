@@ -1,0 +1,8 @@
+.badge {
+  padding: var(--space-4) var(--space-12);
+  border: 1px solid rgb(246 239 226 / 0.35);
+  border-radius: var(--radius-sm);
+  color: var(--brand-cream);
+  font: var(--text-label-s);
+  letter-spacing: var(--ls-label-s);
+}

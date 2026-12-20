@@ -14,16 +14,18 @@ const ProductGrid = ({ eyebrow, title, linkLabel, products, onAddToCart }) => {
       <div className={`container ${styles.inner}`}>
         <SectionHeader eyebrow={eyebrow} title={title} linkLabel={linkLabel} />
         <StockFilter checked={onlyAvailable} onChange={setOnlyAvailable} />
-        <ul className={styles.grid}>
-          {visibleProducts.map((product) => (
-            <li key={product.id}>
-              <ProductCard product={product} onAddToCart={onAddToCart} />
-            </li>
-          ))}
-        </ul>
-        {visibleProducts.length === 0 && (
-          <p className={styles.empty}>No hay productos disponibles.</p>
-        )}
+        <div>
+          <ul className={styles.grid}>
+            {visibleProducts.map((product) => (
+              <li key={product.id}>
+                <ProductCard product={product} onAddToCart={onAddToCart} />
+              </li>
+            ))}
+          </ul>
+          <p className={styles.empty} aria-live="polite">
+            {visibleProducts.length === 0 && "No hay productos disponibles."}
+          </p>
+        </div>
       </div>
     </section>
   );

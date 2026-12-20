@@ -41,7 +41,7 @@ Una fila por componente de React. Lo que se repite en Figma (◇ componente con 
 | Pregunta | Respuesta |
 |---|---|
 | Colores, tipografías y espaciados de la marca (variable CSS → valor) | Colores: `--brand-red` #c8281f, `--brand-cream` #f6efe2, `--brand-ink` #1e1a17, `--brand-butter` #f2c14e. Tipografías: `--font-display` Bricolage Grotesque, `--font-body` DM Sans, `--font-logo` Shrikhand. Espaciados: `--space-4` a `--space-80`. Todo en `src/index.css`. |
-| Qué Auto layout pasa a `flex` y cuál a `grid` | `flex` en `Header`, `Footer`, `SectionHeader`, `Section` y las filas de botones. `grid` en `ProductGrid` (`auto-fill`, `minmax(260px, 1fr)`), `Categories`, `GiftCard` y `ProductCard`. Se adapta al teléfono con `@media`. |
+| Qué Auto layout pasa a `flex` y cuál a `grid` | `flex` en `Header`, `Footer`, `SectionHeader`, `ProductGrid` y las filas de botones. `grid` en `ProductGrid` (`auto-fill`, `minmax(260px, 1fr)`), `Categories`, `GiftCard` y `ProductCard`. Se adapta al teléfono con `@media`. |
 | Módulo de cada componente y sus clases (por ejemplo `ProductCard.module.css` → `.card`, usado como `className={styles.card}`) | Un `.module.css` por componente, usado como `className={styles.xxx}`: `ProductCard.module.css` → `.card`; `Header.module.css` → `.header`, `.iconButton`, `.count`; `StockFilter.module.css` → `.filter`; `ProductGrid.module.css` → `.grid`, `.empty`. |
 | Contraste del texto principal (DevTools) | `--brand-ink` sobre `--brand-cream`: 15,11:1; sobre blanco: 17,28:1. Texto crema sobre rojo de marca: 4,86:1. Todos superan 4,5:1. |
 
